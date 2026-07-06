@@ -1,0 +1,15 @@
+{
+  "@@locale": "en",
+  "appTitle": "Sucre Tours",
+  "navTours": "Tours",
+  "navExperiences": "Experiences",
+  "navChat": "Chat",
+  "navProfile": "Profile",
+  "language": "Language",
+  "languageSpanish": "Spanish",
+  "languageFrench": "French",
+  "languageEnglish": "English",
+  "welcomeTitle": "Welcome to Sucre",
+  "welcomeSubtitle": "Discover the White City with a local guide",
+  "comingSoon": "Coming soon"
+}

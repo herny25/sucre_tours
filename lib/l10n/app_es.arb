@@ -1,0 +1,15 @@
+{
+  "@@locale": "es",
+  "appTitle": "Sucre Tours",
+  "navTours": "Recorridos",
+  "navExperiences": "Experiencias",
+  "navChat": "Chat",
+  "navProfile": "Perfil",
+  "language": "Idioma",
+  "languageSpanish": "Español",
+  "languageFrench": "Francés",
+  "languageEnglish": "Inglés",
+  "welcomeTitle": "Bienvenido a Sucre",
+  "welcomeSubtitle": "Descubre la Ciudad Blanca con un guía local",
+  "comingSoon": "Próximamente"
+}
