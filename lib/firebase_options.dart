@@ -59,4 +59,5 @@ class DefaultFirebaseOptions {
     projectId: 'sucre-tours',
     storageBucket: 'sucre-tours.firebasestorage.app',
   );
+
 }

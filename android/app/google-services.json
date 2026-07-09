@@ -12,7 +12,20 @@
           "package_name": "com.sucretours.sucre_tours"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "230788948705-jhcgrfipn1b0m5a5np9qd37jrvoaej7n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sucretours.sucre_tours",
+            "certificate_hash": "3bc4feeb6100b742bb98272bc37ba204d3945f9b"
+          }
+        },
+        {
+          "client_id": "230788948705-cj9596eq0tqqpvh6u0jgodjpekgqb1na.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyAc2JTEz5JUkKIlpCb2I7vLCxedtfkjJCY"
@@ -20,7 +33,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "230788948705-cj9596eq0tqqpvh6u0jgodjpekgqb1na.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }

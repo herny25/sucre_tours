@@ -43,4 +43,96 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get comingSoon => 'Próximamente';
+
+  @override
+  String get login => 'Iniciar sesión';
+
+  @override
+  String get register => 'Crear cuenta';
+
+  @override
+  String get forgotPassword => '¿Olvidaste tu contraseña?';
+
+  @override
+  String get email => 'Correo electrónico';
+
+  @override
+  String get password => 'Contraseña';
+
+  @override
+  String get confirmPassword => 'Confirmar contraseña';
+
+  @override
+  String get name => 'Nombre';
+
+  @override
+  String get country => 'País';
+
+  @override
+  String get signInWithGoogle => 'Continuar con Google';
+
+  @override
+  String get orDivider => 'o';
+
+  @override
+  String get noAccountRegister => '¿No tienes cuenta? Regístrate';
+
+  @override
+  String get haveAccountLogin => '¿Ya tienes cuenta? Inicia sesión';
+
+  @override
+  String get sendResetLink => 'Enviar enlace de recuperación';
+
+  @override
+  String get resetLinkSent =>
+      'Te enviamos un correo para restablecer tu contraseña';
+
+  @override
+  String get verificationEmailSent => 'Te enviamos un correo de verificación';
+
+  @override
+  String get myProfile => 'Mi perfil';
+
+  @override
+  String get save => 'Guardar';
+
+  @override
+  String get saved => 'Cambios guardados';
+
+  @override
+  String get signOut => 'Cerrar sesión';
+
+  @override
+  String get changePhoto => 'Cambiar foto';
+
+  @override
+  String get fieldRequired => 'Este campo es obligatorio';
+
+  @override
+  String get errInvalidEmail => 'El correo no es válido';
+
+  @override
+  String get errWrongCredentials => 'Correo o contraseña incorrectos';
+
+  @override
+  String get errEmailInUse => 'Ya existe una cuenta con este correo';
+
+  @override
+  String get errWeakPassword =>
+      'La contraseña debe tener al menos 6 caracteres';
+
+  @override
+  String get errPasswordMismatch => 'Las contraseñas no coinciden';
+
+  @override
+  String get errNetwork => 'Sin conexión. Revisa tu internet';
+
+  @override
+  String get errTooManyRequests => 'Demasiados intentos. Espera unos minutos';
+
+  @override
+  String get errGoogleCancelled => 'Inicio con Google cancelado';
+
+  @override
+  String get errGeneric => 'Ocurrió un error. Intenta de nuevo';
 }

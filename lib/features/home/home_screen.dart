@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/providers/locale_provider.dart';
 import '../../l10n/generated/app_localizations.dart';
+import '../profile/profile_screen.dart';
 
 /// Pantalla provisional de Fase 0: valida tema, i18n y navegación.
 /// Se reemplaza por el shell real (tabs por rol) en fases siguientes.
@@ -24,26 +25,29 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
         title: Text(l10n.appTitle),
         actions: [_LanguageMenu()],
       ),
-      body: Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Text(
-              l10n.welcomeTitle,
-              style: Theme.of(context).textTheme.headlineMedium,
-              textAlign: TextAlign.center,
+      body: switch (_tab) {
+        3 => const ProfileScreen(),
+        _ => Center(
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Text(
+                  l10n.welcomeTitle,
+                  style: Theme.of(context).textTheme.headlineMedium,
+                  textAlign: TextAlign.center,
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  l10n.welcomeSubtitle,
+                  style: Theme.of(context).textTheme.bodyLarge,
+                  textAlign: TextAlign.center,
+                ),
+                const SizedBox(height: 24),
+                Chip(label: Text(l10n.comingSoon)),
+              ],
             ),
-            const SizedBox(height: 8),
-            Text(
-              l10n.welcomeSubtitle,
-              style: Theme.of(context).textTheme.bodyLarge,
-              textAlign: TextAlign.center,
-            ),
-            const SizedBox(height: 24),
-            Chip(label: Text(l10n.comingSoon)),
-          ],
-        ),
-      ),
+          ),
+      },
       bottomNavigationBar: NavigationBar(
         selectedIndex: _tab,
         onDestinationSelected: (i) => setState(() => _tab = i),
