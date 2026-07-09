@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "230788948705",
+    "project_id": "sucre-tours",
+    "storage_bucket": "sucre-tours.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:230788948705:android:b6d5dd0f5dcf70a9050da0",
+        "android_client_info": {
+          "package_name": "com.sucretours.sucre_tours"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAc2JTEz5JUkKIlpCb2I7vLCxedtfkjJCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
